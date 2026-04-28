@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Collins Mbah 👋
+🎯 Aspiring Data Scientist | Currently training at TechCrush
+📍 Enugu, Nigeria | Open to remote opportunities
+🚀 Documenting my data science journey from scratch
 
-<!--
-**coledoesTech/coledoesTech** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🛠️ Currently Learning
+- Python
+- Pandas & NumPy
+- Data Visualization (Matplotlib, Seaborn)
+- Statistics for Data Science
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 📌 What I'm Working On
+- Completing my Data Science training at TechCrush
+- Building my first data projects
+- Growing my presence in the tech community
+
+---
+
+## 🔗 Connect With Me
+- 💼 [LinkedIn](https://www.linkedin.com/in/collins-mbah-3ba37b406)
+- 💬 Always open to connecting with like minds!
+
+---
+
+*"Every expert was once a beginner."* 🌱
